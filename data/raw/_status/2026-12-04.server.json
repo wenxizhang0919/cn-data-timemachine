@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-04",
+  "runner": "server",
+  "sources": {
+    "cn_surface_water_quality": {
+      "ok": true,
+      "rows": 74,
+      "seconds": 3.3,
+      "fetched_at_utc": "2026-12-03T16:27:09Z",
+      "file": "weather/cn_surface_water_quality/2026-12/2026-12-04.csv",
+      "sha256": "cc9754602dd5a9a109d816ba3def1ab00bbce62cc600188e5ee5b21cf342b2a9",
+      "fetched": 74,
+      "added": 74,
+      "runs": 1,
+      "warning": "行数骤降：74 行，前一次为 1560 行，可能是数据源改版"
+    }
+  }
+}
