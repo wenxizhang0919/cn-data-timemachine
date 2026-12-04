@@ -125,8 +125,8 @@
     },
     "path": "data/raw/apps/steam_cn/<YYYY-MM>/<YYYY-MM-DD>.csv",
     "first_snapshot": "2026-10-22",
-    "latest_snapshot": "2026-12-03",
-    "days_archived": 40,
+    "latest_snapshot": "2026-12-04",
+    "days_archived": 41,
     "days_missing": 3
   },
   {
