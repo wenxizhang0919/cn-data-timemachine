@@ -93,5 +93,5 @@ def test_steam_collect_reports_partial(monkeypatch):
 
     monkeypatch.setattr(c, "get_json", fake_get_json)
     monkeypatch.setattr(steam_cn, "PAUSE_SECONDS", 0)
-    rows = steam_cn.collect(None, None)
+    rows = steam_cn.collect(None, SimpleNamespace(date="2000-01-02"))
     assert len(rows) == 150 and "topsellers" in steam_cn.LAST_WARNING

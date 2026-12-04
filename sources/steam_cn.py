@@ -6,6 +6,7 @@
 
 import html
 import re
+import sys
 import time
 
 NAME = "steam_cn"
@@ -36,6 +37,8 @@ LISTS = {
     "popularnew": "热门新品",
 }
 TOP_N = 100
+# 去重后一张榜单可能略少于 TOP_N；沿用当天已采榜单时，达到这个行数才算完整
+FULL_ROWS = 95
 PAGE = 25
 PAUSE_SECONDS = 2.0
 RETRIES = 5  # Steam 偶发 502，多试几次
@@ -84,34 +87,72 @@ def parse(results_html: str) -> list[dict]:
     return items
 
 
-def collect(session, run) -> list[dict]:
-    global LAST_WARNING
+def fetch_list(session, key: str, label: str) -> tuple[list[dict], str]:
+    """采一张榜单。返回 (采到的行, 出错说明)；中途出错时保留已采到的部分。"""
     from collect import get_json
 
+    rows, seen, rank = [], set(), 0
+    try:
+        for start in range(0, TOP_N, PAGE):
+            data = get_json(
+                session,
+                URL,
+                retries=RETRIES,
+                params={
+                    "filter": key, "cc": "cn", "l": "schinese",
+                    "start": start, "count": PAGE, "infinite": 1,
+                },
+            )
+            for it in parse(data.get("results_html", "")):
+                if it["appid"] in seen or rank >= TOP_N:
+                    continue
+                seen.add(it["appid"])
+                rank += 1
+                rows.append({"list": label, "rank": rank, **it})
+            time.sleep(PAUSE_SECONDS)
+    except Exception as e:  # noqa: BLE001
+        return rows, f"{key}: {e!r}"
+    return rows, ""
+
+
+def saved_today(date: str) -> dict[str, list[dict]]:
+    """当天早些时候已写入的文件，按榜单分组（没有文件时为空）。"""
+    import collect as core
+
+    path = core.out_path(sys.modules[__name__], date)
+    grouped: dict[str, list[dict]] = {}
+    if path.exists():
+        for row in core.read_csv(path):
+            grouped.setdefault(row["list"], []).append(row)
+    return grouped
+
+
+def collect(session, run) -> list[dict]:
+    global LAST_WARNING
+
     LAST_WARNING = ""
+    got = {key: fetch_list(session, key, label) for key, label in LISTS.items()}
+    # 连接超时多是一阵一阵的：两张榜都试过后，把出错的再整张补采一轮
+    for key, label in LISTS.items():
+        if got[key][1]:
+            again = fetch_list(session, key, label)
+            if not again[1] or len(again[0]) > len(got[key][0]):
+                got[key] = again
+
+    # 当天早些时候采到过的榜单：本次出错时按整张榜单取行数多的一份，
+    # 避免"这次采到畅销榜、上次采到热门新品"时两张凑不到一起（每行保留各自的采集时刻）
+    earlier = saved_today(run.date)
     rows, errors = [], []
     for key, label in LISTS.items():
-        seen, rank = set(), 0
-        try:
-            for start in range(0, TOP_N, PAGE):
-                data = get_json(
-                    session,
-                    URL,
-                    retries=RETRIES,
-                    params={
-                        "filter": key, "cc": "cn", "l": "schinese",
-                        "start": start, "count": PAGE, "infinite": 1,
-                    },
-                )
-                for it in parse(data.get("results_html", "")):
-                    if it["appid"] in seen or rank >= TOP_N:
-                        continue
-                    seen.add(it["appid"])
-                    rank += 1
-                    rows.append({"list": label, "rank": rank, **it})
-                time.sleep(PAUSE_SECONDS)
-        except Exception as e:  # noqa: BLE001
-            errors.append(f"{key}: {e!r}")
+        part, error = got[key]
+        old = earlier.get(label, [])
+        if error and len(old) > len(part):
+            part = old
+            if len(old) >= FULL_ROWS:
+                error = ""
+        rows += part
+        if error:
+            errors.append(error)
     for msg in errors:
         print(f"  [warn] {msg}")
     if not rows:
