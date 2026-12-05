@@ -1,6 +1,6 @@
 {
-  "code_commit": "401569d82484fd235e3914b31f2748428fd7c0a1",
-  "created_at_utc": "2026-12-05T02:28:14Z",
+  "code_commit": "2b9261d5f5216f5d73651c4063955e16bd56b9a5",
+  "created_at_utc": "2026-12-05T03:15:43Z",
   "date": "2026-12-05",
   "files": [
     {
@@ -40,6 +40,24 @@
       "sha256": "b0c0a224efbc67a08cff7ab2080f33f52fc585e2c54254606ab8789558a12400"
     },
     {
+      "bytes": 202139,
+      "category": "apps",
+      "content_id": "mi_appstore_rank@2026-12-05#19fac065aba9",
+      "dataset": "mi_appstore_rank",
+      "path": "data/raw/apps/mi_appstore_rank/2026-12/2026-12-05.csv",
+      "rows": 1747,
+      "sha256": "19fac065aba9c8539b7c8925f6b5c9054102f4447ed949a4f0eea9e7bf145ae8"
+    },
+    {
+      "bytes": 25572,
+      "category": "apps",
+      "content_id": "steam_cn@2026-12-05#bfe01be65a98",
+      "dataset": "steam_cn",
+      "path": "data/raw/apps/steam_cn/2026-12/2026-12-05.csv",
+      "rows": 150,
+      "sha256": "bfe01be65a987152f534ddf52a45c58c016468e5474444f7c4bf3239b0ebfede"
+    },
+    {
       "bytes": 296344,
       "category": "media",
       "content_id": "apple_podcasts_cn@2026-12-05#842daa8ea8c0",
@@ -47,6 +65,24 @@
       "path": "data/raw/media/apple_podcasts_cn/2026-12/2026-12-05.csv",
       "rows": 1894,
       "sha256": "842daa8ea8c0aca9f3cbc9dfe1238505487e9ab6d12c5bd0995f46431532ccf3"
+    },
+    {
+      "bytes": 25256,
+      "category": "real_estate",
+      "content_id": "bj_housing_daily@2026-12-05#668fe7414dca",
+      "dataset": "bj_housing_daily",
+      "path": "data/raw/real_estate/bj_housing_daily/2026-12/2026-12-05.csv",
+      "rows": 213,
+      "sha256": "668fe7414dcab279980e08aa9ff18e0d185b554737353402fce90ed26d6fde73"
+    },
+    {
+      "bytes": 4096,
+      "category": "real_estate",
+      "content_id": "gz_housing_daily@2026-12-05#cf5abd46d28f",
+      "dataset": "gz_housing_daily",
+      "path": "data/raw/real_estate/gz_housing_daily/2026-12/2026-12-05.csv",
+      "rows": 33,
+      "sha256": "cf5abd46d28f3177a9982e1886251b7b0c0ed3ee491c88cd8ecf5fc4a0fa8d1c"
     },
     {
       "bytes": 89469,
@@ -58,13 +94,31 @@
       "sha256": "f13e903055116831f2386c08e15e76690c2a7e894d258440228dce4abf371430"
     },
     {
-      "bytes": 2735574,
+      "bytes": 4465381,
       "category": "weather",
-      "content_id": "cn_surface_water_quality@2026-12-05#a3615ba6c3fd",
+      "content_id": "cn_city_weather_forecast@2026-12-05#b15b295bb3c5",
+      "dataset": "cn_city_weather_forecast",
+      "path": "data/raw/weather/cn_city_weather_forecast/2026-12/2026-12-05.csv",
+      "rows": 17689,
+      "sha256": "b15b295bb3c500f06712624b7c093eb19e25904cceceffc3580f535faf8180de"
+    },
+    {
+      "bytes": 2960079,
+      "category": "weather",
+      "content_id": "cn_surface_water_quality@2026-12-05#ec2f1a246c77",
       "dataset": "cn_surface_water_quality",
       "path": "data/raw/weather/cn_surface_water_quality/2026-12/2026-12-05.csv",
-      "rows": 14452,
-      "sha256": "a3615ba6c3fdf558ec4ed7b16cb037a58dc4e77aff16417b10413da3fa0464f0"
+      "rows": 15642,
+      "sha256": "ec2f1a246c77022a8de92f2ac81556b7a3acf8d2d942cb1b1ae118b07a7c622d"
+    },
+    {
+      "bytes": 6363920,
+      "category": "weather",
+      "content_id": "cn_weather_hourly_obs@2026-12-05#84254d8030b1",
+      "dataset": "cn_weather_hourly_obs",
+      "path": "data/raw/weather/cn_weather_hourly_obs/2026-12/2026-12-05.csv",
+      "rows": 60528,
+      "sha256": "84254d8030b1d0c0536fd2d0107c961492d783ecf6a4d12f23a6cfcbcfdac67e"
     },
     {
       "bytes": 4794,
@@ -98,10 +152,34 @@
       "rows": 14800,
       "runner": "github"
     },
-    "cn_surface_water_quality": {
-      "fetched_at_utc": "2026-12-05T02:27:10Z",
+    "bj_housing_daily": {
+      "fetched_at_utc": "2026-12-05T02:47:09Z",
       "ok": true,
-      "rows": 14452,
+      "rows": 213,
+      "runner": "server"
+    },
+    "cn_city_weather_forecast": {
+      "fetched_at_utc": "2026-12-05T02:47:09Z",
+      "ok": true,
+      "rows": 17689,
+      "runner": "server"
+    },
+    "cn_surface_water_quality": {
+      "fetched_at_utc": "2026-12-05T02:47:09Z",
+      "ok": true,
+      "rows": 15642,
+      "runner": "server"
+    },
+    "cn_weather_hourly_obs": {
+      "fetched_at_utc": "2026-12-05T02:47:09Z",
+      "ok": true,
+      "rows": 60528,
+      "runner": "server"
+    },
+    "gz_housing_daily": {
+      "fetched_at_utc": "2026-12-05T02:47:09Z",
+      "ok": true,
+      "rows": 33,
       "runner": "server"
     },
     "hk_carpark_vacancy": {
@@ -127,6 +205,19 @@
       "ok": true,
       "rows": 470,
       "runner": "github"
+    },
+    "mi_appstore_rank": {
+      "fetched_at_utc": "2026-12-05T02:47:09Z",
+      "ok": true,
+      "rows": 1747,
+      "runner": "server"
+    },
+    "steam_cn": {
+      "fetched_at_utc": "2026-12-05T02:47:09Z",
+      "ok": true,
+      "rows": 150,
+      "runner": "server",
+      "warning": "部分榜单采集中途出错，数据不完整：topsellers: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='store.steampowered.com', port=443): Max retries exceeded with url: /search/results/?filter=topsellers&cc=cn&l=schinese&start=50&count=25&infinite=1 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7d704"
     }
   }
 }
