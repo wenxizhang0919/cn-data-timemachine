@@ -4,14 +4,14 @@
   "sources": {
     "cn_surface_water_quality": {
       "ok": true,
-      "rows": 18738,
-      "seconds": 3.8,
-      "fetched_at_utc": "2026-12-05T05:27:09Z",
+      "rows": 19928,
+      "seconds": 3.7,
+      "fetched_at_utc": "2026-12-05T06:07:09Z",
       "file": "weather/cn_surface_water_quality/2026-12/2026-12-05.csv",
-      "sha256": "4771a081ea53f389395075cc6d3e9b236f89947cf11dab2e6925f0e7fa4261e9",
-      "fetched": 1557,
-      "added": 1236,
-      "runs": 15
+      "sha256": "f38105e05961426c021310f577da13d0484e10faeac1ee08d7f2a420018a48fd",
+      "fetched": 1559,
+      "added": 1190,
+      "runs": 16
     },
     "bj_housing_daily": {
       "ok": true,
@@ -55,12 +55,11 @@
     },
     "steam_cn": {
       "ok": true,
-      "rows": 150,
-      "seconds": 607.2,
-      "fetched_at_utc": "2026-12-05T02:47:09Z",
+      "rows": 200,
+      "seconds": 200.7,
+      "fetched_at_utc": "2026-12-05T06:07:09Z",
       "file": "apps/steam_cn/2026-12/2026-12-05.csv",
-      "sha256": "bfe01be65a987152f534ddf52a45c58c016468e5474444f7c4bf3239b0ebfede",
-      "warning": "部分榜单采集中途出错，数据不完整：topsellers: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='store.steampowered.com', port=443): Max retries exceeded with url: /search/results/?filter=topsellers&cc=cn&l=schinese&start=50&count=25&infinite=1 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7d704"
+      "sha256": "849bd598cdb52a57f4b71a3c65e42869e1859bb5972c44ec99b2dd4aefe7bd97"
     }
   }
 }
