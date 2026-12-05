@@ -1,6 +1,6 @@
 {
-  "code_commit": "b6535a7560557ceddd3a4c227d6837d12d8ed140",
-  "created_at_utc": "2026-12-05T05:28:08Z",
+  "code_commit": "9510b3a243042e0c3835d4d46af7a4372d13793d",
+  "created_at_utc": "2026-12-05T06:11:28Z",
   "date": "2026-12-05",
   "files": [
     {
@@ -49,13 +49,13 @@
       "sha256": "19fac065aba9c8539b7c8925f6b5c9054102f4447ed949a4f0eea9e7bf145ae8"
     },
     {
-      "bytes": 25572,
+      "bytes": 33881,
       "category": "apps",
-      "content_id": "steam_cn@2026-12-05#bfe01be65a98",
+      "content_id": "steam_cn@2026-12-05#849bd598cdb5",
       "dataset": "steam_cn",
       "path": "data/raw/apps/steam_cn/2026-12/2026-12-05.csv",
-      "rows": 150,
-      "sha256": "bfe01be65a987152f534ddf52a45c58c016468e5474444f7c4bf3239b0ebfede"
+      "rows": 200,
+      "sha256": "849bd598cdb52a57f4b71a3c65e42869e1859bb5972c44ec99b2dd4aefe7bd97"
     },
     {
       "bytes": 296344,
@@ -103,13 +103,13 @@
       "sha256": "b15b295bb3c500f06712624b7c093eb19e25904cceceffc3580f535faf8180de"
     },
     {
-      "bytes": 3553759,
+      "bytes": 3778525,
       "category": "weather",
-      "content_id": "cn_surface_water_quality@2026-12-05#4771a081ea53",
+      "content_id": "cn_surface_water_quality@2026-12-05#f38105e05961",
       "dataset": "cn_surface_water_quality",
       "path": "data/raw/weather/cn_surface_water_quality/2026-12/2026-12-05.csv",
-      "rows": 18738,
-      "sha256": "4771a081ea53f389395075cc6d3e9b236f89947cf11dab2e6925f0e7fa4261e9"
+      "rows": 19928,
+      "sha256": "f38105e05961426c021310f577da13d0484e10faeac1ee08d7f2a420018a48fd"
     },
     {
       "bytes": 6363920,
@@ -165,9 +165,9 @@
       "runner": "server"
     },
     "cn_surface_water_quality": {
-      "fetched_at_utc": "2026-12-05T05:27:09Z",
+      "fetched_at_utc": "2026-12-05T06:07:09Z",
       "ok": true,
-      "rows": 18738,
+      "rows": 19928,
       "runner": "server"
     },
     "cn_weather_hourly_obs": {
@@ -213,11 +213,10 @@
       "runner": "server"
     },
     "steam_cn": {
-      "fetched_at_utc": "2026-12-05T02:47:09Z",
+      "fetched_at_utc": "2026-12-05T06:07:09Z",
       "ok": true,
-      "rows": 150,
-      "runner": "server",
-      "warning": "部分榜单采集中途出错，数据不完整：topsellers: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='store.steampowered.com', port=443): Max retries exceeded with url: /search/results/?filter=topsellers&cc=cn&l=schinese&start=50&count=25&infinite=1 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7d704"
+      "rows": 200,
+      "runner": "server"
     }
   }
 }
