@@ -4,14 +4,14 @@
   "sources": {
     "cn_surface_water_quality": {
       "ok": true,
-      "rows": 18606,
+      "rows": 19784,
       "seconds": 3.9,
-      "fetched_at_utc": "2026-12-08T05:27:09Z",
+      "fetched_at_utc": "2026-12-08T06:07:09Z",
       "file": "weather/cn_surface_water_quality/2026-12/2026-12-08.csv",
-      "sha256": "f41153b1f9ca7ad7a58ab69e829e8147aa83f516d962f650204eb0f5f411c0ab",
-      "fetched": 1545,
-      "added": 1221,
-      "runs": 15
+      "sha256": "a7eb4423631a1b29ac0e1695d9d4d29e8c3d774951c45ab374cb427b2bdc6ce0",
+      "fetched": 1544,
+      "added": 1178,
+      "runs": 16
     },
     "bj_housing_daily": {
       "ok": true,
@@ -38,9 +38,12 @@
       "sha256": "798fb8c59fc0dd1ee04e829465e32b53e046d3995c2fea48c621fb3bcb29a842"
     },
     "gz_housing_daily": {
-      "ok": false,
-      "fetched_at_utc": "2026-12-08T02:47:09Z",
-      "error": "RuntimeError(\"签约 接口失败：HTTPError('552 Server Error:  for url: https://zfcj.gz.gov.cn/ysqgk/Api/WebApi/mrxjspfqyxx.ashx')\")"
+      "ok": true,
+      "rows": 33,
+      "seconds": 3.5,
+      "fetched_at_utc": "2026-12-08T06:07:09Z",
+      "file": "real_estate/gz_housing_daily/2026-12/2026-12-08.csv",
+      "sha256": "aa9c78f4f50f4fc6ddc512851ae72dc3a8ebf9362d5a3e1c8c7e13ece7d114b9"
     },
     "mi_appstore_rank": {
       "ok": true,
