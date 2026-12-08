@@ -1,11 +1,7 @@
 <!-- 本文件由 scripts/health.py 自动生成，请勿手改 -->
 # 运行状态
 
-**⚠️ 有 1 个问题** · 检查日期 2026-12-08 · 检查时间 2026-12-08 13:28（北京时间）
-
-## 问题
-
-- `gz_housing_daily`：采集失败：RuntimeError("签约 接口失败：HTTPError('552 Server Error:  for url: https://zfcj.gz.gov.cn/ysqgk/Api/WebApi/mrxjspfqyxx.ashx')"
+**✅ 一切正常** · 检查日期 2026-12-08 · 检查时间 2026-12-08 14:08（北京时间）
 
 ## 各数据集
 
@@ -19,12 +15,12 @@
 | `huggingface_models` | Hugging Face 热度（模型/数据集/应用） | GitHub | ✅ | 49 | 49 | 2026-10-21 |
 | `llm_api_prices` | 大模型 API 价格（OpenRouter） | GitHub | ✅ | 49 | 49 | 2026-10-21 |
 | `cn_city_weather_forecast` | 全国城市 7 天天气预报存档（中央气象台） | 国内服务器 | ✅ | 43 | 45 | 2026-10-22 |
-| `cn_surface_water_quality` | 全国地表水水质自动监测实时数据 | 国内服务器·每小时 | ✅（今天 15 次有新数据，累计 18606 行） | 43 | 45 | 2026-10-22 |
+| `cn_surface_water_quality` | 全国地表水水质自动监测实时数据 | 国内服务器·每小时 | ✅（今天 16 次有新数据，累计 19784 行） | 43 | 45 | 2026-10-22 |
 | `cn_weather_hourly_obs` | 全国城市逐小时天气实况（中央气象台） | 国内服务器 | ✅ | 43 | 45 | 2026-10-22 |
 | `hk_weather_forecast` | 香港天文台九天预报 | GitHub | ✅ | 49 | 49 | 2026-10-21 |
 | `hk_carpark_vacancy` | 香港停车场实时空位 | GitHub | ✅ | 49 | 49 | 2026-10-21 |
 | `bj_housing_daily` | 北京新房与二手房每日网签及库存 | 国内服务器 | ✅ | 43 | 45 | 2026-10-22 |
-| `gz_housing_daily` | 广州新建商品房每日签约与库存（分区） | 国内服务器 | ❌ 采集失败：RuntimeError("签约 接口失败：HTTPError('552 Server Error:  for url: https://zfcj.gz.gov.cn/ysqgk/Api/WebApi/mrxjspfqyxx.ashx')" | 42 | 44 | 2026-10-22 |
+| `gz_housing_daily` | 广州新建商品房每日签约与库存（分区） | 国内服务器 | ✅ | 43 | 45 | 2026-10-22 |
 
 ## 怎么自查
 

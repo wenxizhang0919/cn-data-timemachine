@@ -469,8 +469,8 @@
     },
     "path": "data/raw/real_estate/gz_housing_daily/<YYYY-MM>/<YYYY-MM-DD>.csv",
     "first_snapshot": "2026-10-22",
-    "latest_snapshot": "2026-12-07",
-    "days_archived": 44,
+    "latest_snapshot": "2026-12-08",
+    "days_archived": 45,
     "days_missing": 3
   }
 ]

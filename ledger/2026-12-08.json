@@ -1,6 +1,6 @@
 {
-  "code_commit": "4068107ff8755c652bd27410dc63ae03942cca18",
-  "created_at_utc": "2026-12-08T05:28:12Z",
+  "code_commit": "bfb2d8575140c1f2fda853a727de52c132a5d615",
+  "created_at_utc": "2026-12-08T06:08:22Z",
   "date": "2026-12-08",
   "files": [
     {
@@ -76,6 +76,15 @@
       "sha256": "ca5d56c7bed33b346ecd7939716174d07655cc4c816f43475fd522f47a9678e2"
     },
     {
+      "bytes": 4089,
+      "category": "real_estate",
+      "content_id": "gz_housing_daily@2026-12-08#aa9c78f4f50f",
+      "dataset": "gz_housing_daily",
+      "path": "data/raw/real_estate/gz_housing_daily/2026-12/2026-12-08.csv",
+      "rows": 33,
+      "sha256": "aa9c78f4f50f4fc6ddc512851ae72dc3a8ebf9362d5a3e1c8c7e13ece7d114b9"
+    },
+    {
       "bytes": 89219,
       "category": "transport",
       "content_id": "hk_carpark_vacancy@2026-12-08#838e2c09b69c",
@@ -94,13 +103,13 @@
       "sha256": "e96058ac366296c1b6daefecd7a84ef9b8ffb44d0a8925f32c4ffea40226c49d"
     },
     {
-      "bytes": 3537035,
+      "bytes": 3760430,
       "category": "weather",
-      "content_id": "cn_surface_water_quality@2026-12-08#f41153b1f9ca",
+      "content_id": "cn_surface_water_quality@2026-12-08#a7eb4423631a",
       "dataset": "cn_surface_water_quality",
       "path": "data/raw/weather/cn_surface_water_quality/2026-12/2026-12-08.csv",
-      "rows": 18606,
-      "sha256": "f41153b1f9ca7ad7a58ab69e829e8147aa83f516d962f650204eb0f5f411c0ab"
+      "rows": 19784,
+      "sha256": "a7eb4423631a1b29ac0e1695d9d4d29e8c3d774951c45ab374cb427b2bdc6ce0"
     },
     {
       "bytes": 6359187,
@@ -156,9 +165,9 @@
       "runner": "server"
     },
     "cn_surface_water_quality": {
-      "fetched_at_utc": "2026-12-08T05:27:09Z",
+      "fetched_at_utc": "2026-12-08T06:07:09Z",
       "ok": true,
-      "rows": 18606,
+      "rows": 19784,
       "runner": "server"
     },
     "cn_weather_hourly_obs": {
@@ -168,9 +177,9 @@
       "runner": "server"
     },
     "gz_housing_daily": {
-      "error": "RuntimeError(\"签约 接口失败：HTTPError('552 Server Error:  for url: https://zfcj.gz.gov.cn/ysqgk/Api/WebApi/mrxjspfqyxx.ashx')\")",
-      "fetched_at_utc": "2026-12-08T02:47:09Z",
-      "ok": false,
+      "fetched_at_utc": "2026-12-08T06:07:09Z",
+      "ok": true,
+      "rows": 33,
       "runner": "server"
     },
     "hk_carpark_vacancy": {
