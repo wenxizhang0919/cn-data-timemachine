@@ -4,14 +4,14 @@
   "sources": {
     "cn_surface_water_quality": {
       "ok": true,
-      "rows": 2799,
-      "seconds": 3.5,
-      "fetched_at_utc": "2026-12-13T18:27:08Z",
+      "rows": 4310,
+      "seconds": 3.7,
+      "fetched_at_utc": "2026-12-13T19:27:08Z",
       "file": "weather/cn_surface_water_quality/2026-12/2026-12-14.csv",
-      "sha256": "ebb49aca73d18bf4da2b98e8192c0eeae7510595d114756b9c6b8268a1b1ac3e",
+      "sha256": "1a03d808ce177850284010940eae275c7ca29519a26c196123491e9b169e377f",
       "fetched": 1523,
-      "added": 1507,
-      "runs": 3
+      "added": 1511,
+      "runs": 4
     }
   }
 }
