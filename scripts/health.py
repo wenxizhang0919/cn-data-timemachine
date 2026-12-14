@@ -210,6 +210,10 @@ def main(argv=None) -> int:
         # GitHub 定时任务常被推迟到次日凌晨，此时应检查刚结束的那一天，而不是刚开始的新一天
         date = prev_day(date)
     rep = check(date, now)
+    if not args.date and args.strict and STRICT_LATE_UNTIL_H <= now.astimezone(CST).hour < DEADLINE_HOUR:
+        # 推迟超过 6 点（实测可晚十几个小时）：今天还没到截止时间，要连同前一天一起检查，否则前一天的缺失会漏掉
+        prev = check(prev_day(date), now)
+        rep["problems"] = [f"（{prev['date']}）{p}" for p in prev["problems"]] + rep["problems"]
     text = render(rep)
     if args.write:
         (ROOT / args.write).write_text(text, encoding="utf-8")

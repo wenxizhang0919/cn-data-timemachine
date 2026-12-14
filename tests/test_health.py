@@ -146,3 +146,18 @@ def test_strict_after_midnight_checks_previous_day(tmp_path, monkeypatch):
     health.main(["--strict"])
     health.main([])
     assert seen == ["2026-10-22", "2026-10-23"]
+
+
+def test_strict_delayed_into_daytime_also_checks_previous_day(tmp_path, monkeypatch):
+    seen = []
+    monkeypatch.setattr(
+        health,
+        "check",
+        lambda d, now: seen.append(d) or {"problems": ["缺数据"] if d == D else [], "rows": [], "date": d, "checked_at": ""},
+    )
+    monkeypatch.setattr(health, "render", lambda rep: "")
+    late = datetime(2026, 10, 23, 13, 20, tzinfo=health.CST)  # 前一晚 22:47 的检查推迟到次日午后
+    monkeypatch.setattr(health, "datetime", type("DT", (datetime,), {"now": staticmethod(lambda tz=None: late)}))
+    assert health.main(["--strict"]) == 1
+    assert seen == ["2026-10-23", D]
+
