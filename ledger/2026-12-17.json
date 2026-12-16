@@ -1,6 +1,6 @@
 {
-  "code_commit": "f0e358a5e3350406286843f3f1913cf677f284de",
-  "created_at_utc": "2026-12-16T20:28:17Z",
+  "code_commit": "3261deab36d59432229fc707df9a446104ccdcc4",
+  "created_at_utc": "2026-12-16T21:28:15Z",
   "date": "2026-12-17",
   "files": [
     {
@@ -58,13 +58,13 @@
       "sha256": "ccd3034be589bbe484c9192719c9a64ad8a71941c5c06035259ae7b9b0a6fe66"
     },
     {
-      "bytes": 1085957,
+      "bytes": 1316483,
       "category": "weather",
-      "content_id": "cn_surface_water_quality@2026-12-17#d73388a25ac1",
+      "content_id": "cn_surface_water_quality@2026-12-17#ff406ed2be3a",
       "dataset": "cn_surface_water_quality",
       "path": "data/raw/weather/cn_surface_water_quality/2026-12/2026-12-17.csv",
-      "rows": 5741,
-      "sha256": "d73388a25ac1b40c72c9416438a60c5a6d62a6b9c9b8cdcea4bf8965cd08d32b"
+      "rows": 6958,
+      "sha256": "ff406ed2be3a501b0805041f356d41c88ed0f73362391630596c4378fe6feb95"
     },
     {
       "bytes": 5450,
@@ -99,9 +99,9 @@
       "runner": "github"
     },
     "cn_surface_water_quality": {
-      "fetched_at_utc": "2026-12-16T20:27:09Z",
+      "fetched_at_utc": "2026-12-16T21:27:09Z",
       "ok": true,
-      "rows": 5741,
+      "rows": 6958,
       "runner": "server"
     },
     "hk_carpark_vacancy": {
