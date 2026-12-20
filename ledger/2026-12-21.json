@@ -1,0 +1,133 @@
+{
+  "code_commit": "567276475477875d5b8dd26de2546cd994b24ecb",
+  "created_at_utc": "2026-12-20T16:33:59Z",
+  "date": "2026-12-21",
+  "files": [
+    {
+      "bytes": 167665,
+      "category": "ai",
+      "content_id": "huggingface_models@2026-12-21#3127e04f9d65",
+      "dataset": "huggingface_models",
+      "path": "data/raw/ai/huggingface_models/2026-12/2026-12-21.csv",
+      "rows": 1213,
+      "sha256": "3127e04f9d659e5448cf6886149b4c4ea52dcad3b7a0b41ac1805afb4492617f"
+    },
+    {
+      "bytes": 66795,
+      "category": "ai",
+      "content_id": "llm_api_prices@2026-12-21#f935b783f2be",
+      "dataset": "llm_api_prices",
+      "path": "data/raw/ai/llm_api_prices/2026-12/2026-12-21.csv",
+      "rows": 479,
+      "sha256": "f935b783f2be6fe1b1a147bb8438b820e20058ade17b9782417762422c0af327"
+    },
+    {
+      "bytes": 1757574,
+      "category": "apps",
+      "content_id": "appstore_cn@2026-12-21#c2d3baf39ff1",
+      "dataset": "appstore_cn",
+      "path": "data/raw/apps/appstore_cn/2026-12/2026-12-21.csv",
+      "rows": 8360,
+      "sha256": "c2d3baf39ff1426851a3c8e60b475901fd260056ed68ef5350d507f8a54b5889"
+    },
+    {
+      "bytes": 2272409,
+      "category": "apps",
+      "content_id": "appstore_global@2026-12-21#b6218f8a78a3",
+      "dataset": "appstore_global",
+      "path": "data/raw/apps/appstore_global/2026-12/2026-12-21.csv",
+      "rows": 14800,
+      "sha256": "b6218f8a78a312c7a2cdd14bfd7a291f899b8e72aef9cf124dfad43e82b4e515"
+    },
+    {
+      "bytes": 296756,
+      "category": "media",
+      "content_id": "apple_podcasts_cn@2026-12-21#3579244342b4",
+      "dataset": "apple_podcasts_cn",
+      "path": "data/raw/media/apple_podcasts_cn/2026-12/2026-12-21.csv",
+      "rows": 1898,
+      "sha256": "3579244342b4bd389188b4a5a6cdf5f0ad48c8e2124e7401c9fd962122426572"
+    },
+    {
+      "bytes": 89441,
+      "category": "transport",
+      "content_id": "hk_carpark_vacancy@2026-12-21#0a1d5de43f5f",
+      "dataset": "hk_carpark_vacancy",
+      "path": "data/raw/transport/hk_carpark_vacancy/2026-12/2026-12-21.csv",
+      "rows": 763,
+      "sha256": "0a1d5de43f5f9e1185c8ce7366ee507578c8934625d1aa86453123c0b95c9a92"
+    },
+    {
+      "bytes": 17430,
+      "category": "weather",
+      "content_id": "cn_surface_water_quality@2026-12-21#468b57202894",
+      "dataset": "cn_surface_water_quality",
+      "path": "data/raw/weather/cn_surface_water_quality/2026-12/2026-12-21.csv",
+      "rows": 87,
+      "sha256": "468b57202894a931e6e01b013cf3143470d1c260ffa56c1a899a1a4aaf33b5ed"
+    },
+    {
+      "bytes": 5135,
+      "category": "weather",
+      "content_id": "hk_weather_forecast@2026-12-21#8e27df1b7fe5",
+      "dataset": "hk_weather_forecast",
+      "path": "data/raw/weather/hk_weather_forecast/2026-12/2026-12-21.csv",
+      "rows": 9,
+      "sha256": "8e27df1b7fe586152fb63b8175a3a213d9f4d69f622429ff49363af9812b33a1"
+    }
+  ],
+  "prev_date": "2026-12-20",
+  "prev_ledger_sha256": "e054fd11d90f9694048b8496352e0667adb1890566e9856fb04fe251f7f01af0",
+  "schema": "cn-data-timemachine/ledger/v1",
+  "sources": {
+    "apple_podcasts_cn": {
+      "fetched_at_utc": "2026-12-20T16:28:14Z",
+      "ok": true,
+      "rows": 1898,
+      "runner": "github"
+    },
+    "appstore_cn": {
+      "fetched_at_utc": "2026-12-20T16:28:14Z",
+      "ok": true,
+      "rows": 8360,
+      "runner": "github"
+    },
+    "appstore_global": {
+      "fetched_at_utc": "2026-12-20T16:28:14Z",
+      "ok": true,
+      "rows": 14800,
+      "runner": "github"
+    },
+    "cn_surface_water_quality": {
+      "fetched_at_utc": "2026-12-20T16:27:09Z",
+      "ok": true,
+      "rows": 87,
+      "runner": "server",
+      "warning": "行数骤降：87 行，前一次为 1525 行，可能是数据源改版"
+    },
+    "hk_carpark_vacancy": {
+      "fetched_at_utc": "2026-12-20T16:28:14Z",
+      "ok": true,
+      "rows": 763,
+      "runner": "github"
+    },
+    "hk_weather_forecast": {
+      "fetched_at_utc": "2026-12-20T16:28:14Z",
+      "ok": true,
+      "rows": 9,
+      "runner": "github"
+    },
+    "huggingface_models": {
+      "fetched_at_utc": "2026-12-20T16:28:14Z",
+      "ok": true,
+      "rows": 1213,
+      "runner": "github"
+    },
+    "llm_api_prices": {
+      "fetched_at_utc": "2026-12-20T16:28:14Z",
+      "ok": true,
+      "rows": 479,
+      "runner": "github"
+    }
+  }
+}
