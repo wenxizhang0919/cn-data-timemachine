@@ -4,14 +4,62 @@
   "sources": {
     "cn_surface_water_quality": {
       "ok": true,
-      "rows": 14191,
+      "rows": 15313,
       "seconds": 3.7,
-      "fetched_at_utc": "2026-12-21T02:27:09Z",
+      "fetched_at_utc": "2026-12-21T02:47:09Z",
       "file": "weather/cn_surface_water_quality/2026-12/2026-12-21.csv",
-      "sha256": "4faf41804f8c5284886df35d579113b891928d06a920700843ccdcbb0ea27b5c",
+      "sha256": "9ebd95d70bd51a5bba4ca9ccdee58b0049a96052ecb2940b26ef68b1bc4cfadb",
       "fetched": 1520,
-      "added": 1508,
-      "runs": 11
+      "added": 1122,
+      "runs": 12
+    },
+    "bj_housing_daily": {
+      "ok": true,
+      "rows": 213,
+      "seconds": 0.2,
+      "fetched_at_utc": "2026-12-21T02:47:09Z",
+      "file": "real_estate/bj_housing_daily/2026-12/2026-12-21.csv",
+      "sha256": "18d8da8c56ce20ed33967fb0c619ff943e54d520b9c4419ba26677b06b004b42"
+    },
+    "cn_city_weather_forecast": {
+      "ok": true,
+      "rows": 17689,
+      "seconds": 963.7,
+      "fetched_at_utc": "2026-12-21T02:47:09Z",
+      "file": "weather/cn_city_weather_forecast/2026-12/2026-12-21.csv",
+      "sha256": "f874c80421aa4d7c356d628fe6df8b3c1ad03e98334cef7ea1c11bb42b4f4cdc"
+    },
+    "cn_weather_hourly_obs": {
+      "ok": true,
+      "rows": 60528,
+      "seconds": 0.5,
+      "fetched_at_utc": "2026-12-21T02:47:09Z",
+      "file": "weather/cn_weather_hourly_obs/2026-12/2026-12-21.csv",
+      "sha256": "400ee504b4c14ee750005b139805ab66c129ce99ee60181b620ff184c9516f9a"
+    },
+    "gz_housing_daily": {
+      "ok": true,
+      "rows": 33,
+      "seconds": 3.5,
+      "fetched_at_utc": "2026-12-21T02:47:09Z",
+      "file": "real_estate/gz_housing_daily/2026-12/2026-12-21.csv",
+      "sha256": "d9f1dbe74640d900daa9a4122f64c07120cec6d0b0b66b11d2cdbd77d604d2d9"
+    },
+    "mi_appstore_rank": {
+      "ok": true,
+      "rows": 1749,
+      "seconds": 56.9,
+      "fetched_at_utc": "2026-12-21T02:47:09Z",
+      "file": "apps/mi_appstore_rank/2026-12/2026-12-21.csv",
+      "sha256": "1d76ac3dec545a5c190ea2b58125c0762f285b59e35816a59d64d9ca77797972"
+    },
+    "steam_cn": {
+      "ok": true,
+      "rows": 200,
+      "seconds": 224.8,
+      "fetched_at_utc": "2026-12-21T02:47:09Z",
+      "file": "apps/steam_cn/2026-12/2026-12-21.csv",
+      "sha256": "32321698b2dec8409b4d97abd0b02c7c90149a24e2b3abd33e3b7cb4479c1457"
     }
   }
 }
