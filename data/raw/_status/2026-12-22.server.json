@@ -4,14 +4,63 @@
   "sources": {
     "cn_surface_water_quality": {
       "ok": true,
-      "rows": 14255,
-      "seconds": 5.0,
-      "fetched_at_utc": "2026-12-22T02:27:09Z",
+      "rows": 15379,
+      "seconds": 5.4,
+      "fetched_at_utc": "2026-12-22T02:47:09Z",
       "file": "weather/cn_surface_water_quality/2026-12/2026-12-22.csv",
-      "sha256": "09d7a10db147c8dc1258542c34612897ebf97b55b86c76f4bfc1529755bb0264",
-      "fetched": 1529,
-      "added": 1515,
-      "runs": 11
+      "sha256": "125e306da20ef437531f027a02ed546d2850a23cf23a6d3f2dff7f12589972ce",
+      "fetched": 1532,
+      "added": 1124,
+      "runs": 12
+    },
+    "bj_housing_daily": {
+      "ok": true,
+      "rows": 213,
+      "seconds": 0.2,
+      "fetched_at_utc": "2026-12-22T02:47:09Z",
+      "file": "real_estate/bj_housing_daily/2026-12/2026-12-22.csv",
+      "sha256": "a81a14f094999791a2de2aa67a37708ce7baf2d4556794f587594878db6af75f"
+    },
+    "cn_city_weather_forecast": {
+      "ok": true,
+      "rows": 17689,
+      "seconds": 1171.5,
+      "fetched_at_utc": "2026-12-22T02:47:09Z",
+      "file": "weather/cn_city_weather_forecast/2026-12/2026-12-22.csv",
+      "sha256": "6e9cff9182390c00fe06986884deb6d2890ad8cf372bdea71d51b27994ac4e21"
+    },
+    "cn_weather_hourly_obs": {
+      "ok": true,
+      "rows": 60528,
+      "seconds": 0.5,
+      "fetched_at_utc": "2026-12-22T02:47:09Z",
+      "file": "weather/cn_weather_hourly_obs/2026-12/2026-12-22.csv",
+      "sha256": "aeb270dbefdc2d880cc3aec6ea701b75d94e8d0ae513dc6301470cb4897a523d"
+    },
+    "gz_housing_daily": {
+      "ok": true,
+      "rows": 33,
+      "seconds": 3.5,
+      "fetched_at_utc": "2026-12-22T02:47:09Z",
+      "file": "real_estate/gz_housing_daily/2026-12/2026-12-22.csv",
+      "sha256": "2c40904b6a406fb6f416cb5164b2a28937f6485b03236081c98eac7d145bee49"
+    },
+    "mi_appstore_rank": {
+      "ok": true,
+      "rows": 1750,
+      "seconds": 58.1,
+      "fetched_at_utc": "2026-12-22T02:47:09Z",
+      "file": "apps/mi_appstore_rank/2026-12/2026-12-22.csv",
+      "sha256": "d725ac3e2bae8e0e6aa797bf0d516a18aaf3aa0a2972c2614298526d0168d0e3"
+    },
+    "steam_cn": {
+      "ok": true,
+      "rows": 175,
+      "seconds": 852.6,
+      "fetched_at_utc": "2026-12-22T02:47:09Z",
+      "file": "apps/steam_cn/2026-12/2026-12-22.csv",
+      "sha256": "7bc0ae0097f3e7731a4725ae6ee2dc1e65a812d0414a8a2093d2efd8951283b5",
+      "warning": "部分榜单采集中途出错，数据不完整：topsellers: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='store.steampowered.com', port=443): Max retries exceeded with url: /search/results/?filter=topsellers&cc=cn&l=schinese&start=75&count=25&infinite=1 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7ba19"
     }
   }
 }
