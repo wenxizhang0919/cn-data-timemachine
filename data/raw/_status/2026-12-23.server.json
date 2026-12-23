@@ -11,7 +11,8 @@
       "sha256": "d25c41165a26a4cc1b123f2ea1b51fe263b5ff115ad2ce1927883db8a20575e4",
       "fetched": 1533,
       "added": 1447,
-      "runs": 23
+      "runs": 23,
+      "last_error": "2026-12-23T12:47:09Z ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
     },
     "bj_housing_daily": {
       "ok": true,
