@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-30",
+  "runner": "github",
+  "sources": {
+    "apple_podcasts_cn": {
+      "ok": true,
+      "rows": 1884,
+      "seconds": 17.0,
+      "fetched_at_utc": "2026-12-29T16:28:52Z",
+      "file": "media/apple_podcasts_cn/2026-12/2026-12-30.csv",
+      "sha256": "5d0be767f12de20c2cb713ac553c742481e2350f75d3e6d67ba19bb51665678d"
+    },
+    "appstore_cn": {
+      "ok": true,
+      "rows": 8354,
+      "seconds": 105.3,
+      "fetched_at_utc": "2026-12-29T16:28:52Z",
+      "file": "apps/appstore_cn/2026-12/2026-12-30.csv",
+      "sha256": "29398359b21a33d2c0619fcabe3d710f6da4eedde8de3a361cf72a617aec6620"
+    },
+    "appstore_global": {
+      "ok": true,
+      "rows": 14800,
+      "seconds": 212.4,
+      "fetched_at_utc": "2026-12-29T16:28:52Z",
+      "file": "apps/appstore_global/2026-12/2026-12-30.csv",
+      "sha256": "2c4bb667b80474ca2376ba35851008be90dd504658dca2af910a747f97e16d1f"
+    },
+    "hk_carpark_vacancy": {
+      "ok": true,
+      "rows": 761,
+      "seconds": 2.4,
+      "fetched_at_utc": "2026-12-29T16:28:52Z",
+      "file": "transport/hk_carpark_vacancy/2026-12/2026-12-30.csv",
+      "sha256": "398aaf9dd97ba46bd26bff13e51aa05fce8e4e0105165f57333c2b546ed177f0"
+    },
+    "hk_weather_forecast": {
+      "ok": true,
+      "rows": 9,
+      "seconds": 1.0,
+      "fetched_at_utc": "2026-12-29T16:28:52Z",
+      "file": "weather/hk_weather_forecast/2026-12/2026-12-30.csv",
+      "sha256": "f2b240dbdf9abbad4fbcc4c1edda3437e86eaa4a2ca96486688791e1710ce9fb"
+    },
+    "huggingface_models": {
+      "ok": true,
+      "rows": 1214,
+      "seconds": 13.7,
+      "fetched_at_utc": "2026-12-29T16:28:52Z",
+      "file": "ai/huggingface_models/2026-12/2026-12-30.csv",
+      "sha256": "198ef4294a729b64b4a1e8d458f086b73ae35738c1098f7f9e237d75fc10ce9f"
+    },
+    "llm_api_prices": {
+      "ok": true,
+      "rows": 491,
+      "seconds": 0.1,
+      "fetched_at_utc": "2026-12-29T16:28:52Z",
+      "file": "ai/llm_api_prices/2026-12/2026-12-30.csv",
+      "sha256": "44d22b8f1e0bee28c42a5c3cc7ac6d325c290a0a015a0246a0c5e5d580524717"
+    }
+  }
+}
