@@ -1,6 +1,6 @@
 {
-  "code_commit": "49454da4e6dac2666bf6b099e684a39866a1729d",
-  "created_at_utc": "2026-12-29T08:28:33Z",
+  "code_commit": "416630b6ccee6481fb8a44666267b2acc1dfbe9b",
+  "created_at_utc": "2026-12-29T09:29:29Z",
   "date": "2026-12-29",
   "files": [
     {
@@ -103,13 +103,13 @@
       "sha256": "47662a607145d1d390b1c0c7c6cde8f778b40f33f926085005df541af1ee5391"
     },
     {
-      "bytes": 4359719,
+      "bytes": 4597968,
       "category": "weather",
-      "content_id": "cn_surface_water_quality@2026-12-29#aba1ba95f129",
+      "content_id": "cn_surface_water_quality@2026-12-29#71bcdc12ef85",
       "dataset": "cn_surface_water_quality",
       "path": "data/raw/weather/cn_surface_water_quality/2026-12/2026-12-29.csv",
-      "rows": 22944,
-      "sha256": "aba1ba95f1293219ad1d0cb26ad6187ef0da8b8ff694b6770d53cc08d85f83be"
+      "rows": 24188,
+      "sha256": "71bcdc12ef853ab30c5fbb5828cefa1dd98a7027205dee0250c1640ba325fab6"
     },
     {
       "bytes": 6353980,
@@ -165,9 +165,9 @@
       "runner": "server"
     },
     "cn_surface_water_quality": {
-      "fetched_at_utc": "2026-12-29T08:27:09Z",
+      "fetched_at_utc": "2026-12-29T09:27:09Z",
       "ok": true,
-      "rows": 22944,
+      "rows": 24188,
       "runner": "server"
     },
     "cn_weather_hourly_obs": {
